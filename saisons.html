@@ -1,6 +1,9 @@
 <!DOCTYPE html>
+<!--indique au navigateur que c'est une page html-->
 <html lang="fr">
+  <!--indique que la page html est en français-->
 <head>
+  <!--données externes-->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Mes recettes de saison</title>
@@ -11,15 +14,16 @@
 </head>
 
 <body data-saison="automne">
-
+<!--section animation et particules-->
   <div id="particules" aria-hidden="true"></div>
 
   <header>
+    <!--en tête de la page-->
     <p class="deco" id="deco"></p>
     <h1 id="titre"></h1>
     <p class="sous-titre" id="sous-titre"></p>
   </header>
-
+<!--navigation avec les onglets par saison-->
   <nav class="onglets" role="tablist" aria-label="Choisir une saison">
     <button class="onglet" role="tab" data-saison="printemps">🌸 Printemps</button>
     <button class="onglet" role="tab" data-saison="ete">☀️ Été</button>
@@ -28,15 +32,18 @@
   </nav>
 
   <main>
+    <!--contenu principal (les recettes)-->
     <div class="recettes" id="recettes"></div>
     <noscript><p>Activez JavaScript pour afficher les recettes.</p></noscript>
   </main>
 
   <footer>
+    <!--pied de page-->
     <p id="pied"></p>
   </footer>
 
   <script>
+    <!--guide d'utilisation des recettes-->
     /* ============================================================
        MES RECETTES
        Pour ajouter une recette : copiez un bloc { ... } complet
@@ -44,9 +51,11 @@
        Pour mettre une photo : ajoutez   photo: "images/ma-photo.jpg",
        Pour un sticker dans le coin :    sticker: "images/mon-image.jpg",
        ============================================================ */
-    const SAISONS = {
+    const SAISONS = { 
+      <!--données principales des saisons-->
 
-      printemps: {
+      printemps: { 
+        <!--configuration de : Printemps-->
         titre: "Bonjour printemps !",
         sous: "Neuf recettes fraîches et fleuries",
         deco: "🌷 🌸 🌿",
@@ -92,7 +101,8 @@
         ]
       },
 
-      ete: {
+      ete: { 
+        <!--configuration de : Eté-->
         titre: "Vive l'été !",
         sous: "Neuf recettes ensoleillées pour les jours de plage",
         deco: "☀️ 🌴 🍉",
@@ -138,7 +148,8 @@
         ]
       },
 
-      automne: {
+      automne: { 
+        <!--configuration de : Automne-->
         titre: "Mon automne cosy",
         sous: "Neuf recettes réconfortantes pour les jours de pluie",
         deco: "🍂 🍁 🍂",
@@ -184,7 +195,8 @@
         ]
       },
 
-      hiver: {
+      hiver: { 
+        <!--confguration de : Hiver-->
         titre: "Joyeux Noël !",
         sous: "Neuf recettes de fête, façon Noël d'antan",
         deco: "❄ 🎄 ❄",

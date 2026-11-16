@@ -3,7 +3,8 @@
    ============================================================ */
 
 /* 🌸 PRINTEMPS : pastels, fleurs, herbe tendre */
-body[data-saison="printemps"] {
+body[data-saison="printemps"] { 
+/*typographie de la saison*/
   --f-h1: 'Pacifico', cursive;
   --f-h2: 'Pacifico', cursive;
   --f-script: 'Pacifico', cursive;
@@ -12,9 +13,11 @@ body[data-saison="printemps"] {
   --h2-size: 1.35rem; --h3-size: 1.1rem; --sous-size: 1.35rem;
   --badge-size: 1rem; --pied-size: 1.3rem; --tab-size: 1rem;
 
+/*couleurs et fonds*/
   --bg: #fffaf6; --papier: #ffffff; --texte: #4a3a45;
   --c1: #d6336c; --c2: #2f8f4e; --c3: #7c4dbd; --accent: #f4a6c4;
 
+  /*en tête*/
   --header-bg:
     radial-gradient(ellipse 110px 34px at 14% 34%, rgba(255,255,255,.95), transparent 70%),
     radial-gradient(ellipse 140px 40px at 84% 26%, rgba(255,255,255,.95), transparent 70%),
@@ -22,10 +25,12 @@ body[data-saison="printemps"] {
   --titre-couleur: #d6336c; --sous-couleur: #2f6f45;
   --h1-ombre: 3px 3px 0 #ffffff;
 
+/*navigation et éléments*/
   --nav-bg: #9bd8a8; --nav-txt: #1f4d2e;
   --tab-bg: rgba(255,255,255,.5); --tab-on-bg: #ffffff; --tab-on-txt: #d6336c;
   --info-bg: #ffe3ee;
 
+  /*motifs d'arrière plan */
   --motif:
     radial-gradient(rgba(240,120,170,.18) 5px, transparent 5px),
     radial-gradient(rgba(110,190,130,.22) 4px, transparent 4px);
@@ -33,7 +38,8 @@ body[data-saison="printemps"] {
 }
 
 /* ☀️ ÉTÉ : plage, auvent rayé, soleil, mer turquoise */
-body[data-saison="ete"] {
+body[data-saison="ete"] { 
+  /*typographie*/
   --f-h1: 'Lilita One', cursive;
   --f-h2: 'Lilita One', cursive;
   --f-script: 'Lilita One', cursive;
@@ -42,19 +48,23 @@ body[data-saison="ete"] {
   --h2-size: 1.5rem; --h3-size: 1.25rem; --sous-size: 1.5rem;
   --badge-size: 1rem; --pied-size: 1.4rem; --tab-size: 1.1rem;
 
+  /*couleurs et fonds*/
   --bg: #fff6dc; --papier: #fffdf7; --texte: #3d2f1c;
   --c1: #e63946; --c2: #0782a3; --c3: #c25e00; --accent: #ffd166;
 
+  /*en tête*/
   --header-bg:
     radial-gradient(circle at 86% 46%, #fff3b0 0 44px, rgba(255,243,176,.55) 45px 78px, transparent 79px),
     linear-gradient(180deg, #ffe08a 0%, #ffc857 100%);
   --titre-couleur: #fffdf2; --sous-couleur: #0b5d73;
   --h1-ombre: 4px 4px 0 #e63946, 8px 8px 0 #0782a3;
 
+  /*navigation et éléments*/
   --nav-bg: #0782a3; --nav-txt: #ffffff;
   --tab-bg: rgba(255,255,255,.18); --tab-on-bg: #ffd166; --tab-on-txt: #7a3b00;
   --info-bg: #ffefb8;
 
+  /*motifs d'arrière plan*/
   --motif:
     radial-gradient(rgba(7,130,163,.10) 6px, transparent 6px),
     radial-gradient(rgba(255,180,0,.22) 4px, transparent 4px);
@@ -62,7 +72,8 @@ body[data-saison="ete"] {
 }
 
 /* 🍂 AUTOMNE : feuilles mortes, papier crémeux, livre de cuisine */
-body[data-saison="automne"] {
+body[data-saison="automne"] { 
+  /*typographie*/
   --f-h1: 'Playfair Display', Georgia, serif;
   --f-h2: 'Playfair Display', Georgia, serif;
   --f-script: 'Caveat', cursive;
@@ -71,23 +82,28 @@ body[data-saison="automne"] {
   --h2-size: 1.4rem; --h3-size: 1.6rem; --sous-size: 1.9rem;
   --badge-size: 1.3rem; --pied-size: 1.8rem; --tab-size: 1.4rem;
 
+  /*couleurs et fonds*/
   --bg: #fbf1e1; --papier: #fffaf1; --texte: #4a3123;
   --c1: #b5532a; --c2: #66713a; --c3: #7a2e2e; --accent: #d9a441;
 
+  /*en tête*/
   --header-bg: #b5532a;
   --titre-couleur: #fbf1e1; --sous-couleur: #f2c46d;
   --h1-ombre: 3px 3px 0 #7a2e2e;
 
+  /*navigation et éléments*/
   --nav-bg: #4a3123; --nav-txt: #fbf1e1;
   --tab-bg: rgba(255,255,255,.12); --tab-on-bg: #d9a441; --tab-on-txt: #4a3123;
   --info-bg: #f3e3c3;
 
+  /*motifs d'arrière plan*/
   --motif: radial-gradient(rgba(181,83,42,.12) 1.5px, transparent 1.5px);
   --motif-taille: 22px 22px; --motif-pos: 0 0;
 }
 
 /* ❄️ HIVER : Noël rétro, guirlande, sucre d'orge */
-body[data-saison="hiver"] {
+body[data-saison="hiver"] { 
+  /*typographie*/
   --f-h1: 'Mountains of Christmas', cursive;
   --f-h2: 'Lobster', cursive;
   --f-script: 'Lobster', cursive;
@@ -96,17 +112,21 @@ body[data-saison="hiver"] {
   --h2-size: 1.55rem; --h3-size: 1.4rem; --sous-size: 1.8rem;
   --badge-size: 1.1rem; --pied-size: 1.5rem; --tab-size: 1.15rem;
 
+  /*couleurs et fonds*/
   --bg: #fff8e7; --papier: #fffdf6; --texte: #3d2b1f;
   --c1: #c8102e; --c2: #0b6e4f; --c3: #1f7f7c; --accent: #e0a526;
 
+  /*en tête*/
   --header-bg: #c8102e;
   --titre-couleur: #fff8e7; --sous-couleur: #ffe08a;
   --h1-ombre: 4px 4px 0 #7a0a1d;
 
+  /*navigation et éléments*/
   --nav-bg: #0b6e4f; --nav-txt: #fff8e7;
   --tab-bg: rgba(255,255,255,.15); --tab-on-bg: #fffdf6; --tab-on-txt: #c8102e;
   --info-bg: #fff0c2;
 
+  /*motifs d'arrière plan*/
   --motif:
     radial-gradient(rgba(200,16,46,.13) 4px, transparent 4px),
     radial-gradient(rgba(11,110,79,.13) 4px, transparent 4px);
@@ -117,9 +137,11 @@ body[data-saison="hiver"] {
    2. BASE COMMUNE
    ============================================================ */
 * { margin: 0; padding: 0; box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; } 
+/*défilement fluide*/
 
-body {
+body { 
+  /*style général du coprs de page*/
   font-family: var(--f-body);
   line-height: 1.7;
   color: var(--texte);
@@ -143,12 +165,14 @@ header::before,
 header::after { content: none; display: block; }
 
 .deco { 
+  /*éléments décoratifs*/
   font-size: 2rem;
   letter-spacing: 12px;
   margin-bottom: 6px;
 }
 
 h1 { 
+  /*titre principal*/
   font-family: var(--f-h1);
   font-weight: var(--h1-weight);
   font-style: var(--h1-style);
@@ -159,6 +183,7 @@ h1 {
 }
 
 .sous-titre {
+  /*sous titre*/
   font-family: var(--f-script);
   font-size: var(--sous-size);
   color: var(--sous-couleur);
@@ -166,7 +191,8 @@ h1 {
 }
 
 /* ---------- Onglets ---------- */
-.onglets {
+.onglets { 
+  
   position: sticky;
   top: 0;
   z-index: 30;
@@ -179,7 +205,7 @@ h1 {
   box-shadow: 0 6px 14px rgba(0, 0, 0, 0.18);
 }
 
-.onglet {
+.onglet { 
   font-family: var(--f-script);
   font-size: var(--tab-size);
   color: var(--nav-txt);
@@ -190,9 +216,9 @@ h1 {
   cursor: pointer;
   transition: transform 0.2s, background 0.2s;
 }
-
+/*style de base d'un onglet*/
 .onglet:hover { transform: translateY(-2px); }
-
+/*effet au survol*/
 .onglet.actif {
   background: var(--tab-on-bg);
   color: var(--tab-on-txt);
@@ -200,7 +226,7 @@ h1 {
   transform: translateY(-2px);
   box-shadow: 0 4px 0 rgba(0, 0, 0, 0.22);
 }
-
+/*etat de l'onglet actif*/
 .onglet:focus-visible {
   outline: 3px solid var(--accent);
   outline-offset: 2px;
@@ -212,7 +238,7 @@ main {
   margin: 0 auto;
   padding: 50px 20px 20px;
 }
-
+/*grille de mise en page*/
 .recettes {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -232,18 +258,18 @@ main {
   animation-delay: calc(var(--i) * 70ms);
   transition: transform 0.25s, box-shadow 0.25s;
 }
-
+/*alternace des couleurs des cartes*/
 .recette:nth-child(3n+2) { --c: var(--c2); }
 .recette:nth-child(3n)   { --c: var(--c3); }
-
+/*effet de survol des cartes*/
 .recette:hover { transform: translateY(-6px); }
-
+/*style des emoji*/
 .emoji {
   font-size: 3rem;
   line-height: 1.3;
   margin-bottom: 4px;
 }
-
+/*titre de la recette*/
 .recette h2 {
   font-family: var(--f-h2);
   font-weight: var(--h2-weight);
@@ -252,7 +278,7 @@ main {
   line-height: 1.25;
   margin-bottom: 8px;
 }
-
+/**/
 .infos {
   display: inline-block;
   background: var(--info-bg);
