@@ -1,7 +1,7 @@
 /* ============================================================
    1. THÈMES : chaque saison a ses couleurs, ses polices, son décor
    ============================================================ */
-
+/*définit les caractéristiques esthétiques de chaque page (saison)*/
 /* 🌸 PRINTEMPS : pastels, fleurs, herbe tendre */
 body[data-saison="printemps"] { 
 /*typographie de la saison*/
@@ -263,7 +263,7 @@ main {
 .recette:nth-child(3n)   { --c: var(--c3); }
 /*effet de survol des cartes*/
 .recette:hover { transform: translateY(-6px); }
-/*style des emoji*/
+/*style des emojis*/
 .emoji {
   font-size: 3rem;
   line-height: 1.3;
@@ -278,7 +278,7 @@ main {
   line-height: 1.25;
   margin-bottom: 8px;
 }
-/**/
+/*toutes les infos*/
 .infos {
   display: inline-block;
   background: var(--info-bg);
@@ -288,7 +288,7 @@ main {
   border-radius: 999px;
   margin-bottom: 14px;
 }
-
+/*bouton qui se déplie pour le sommaire*/
 summary {
   display: table;
   margin: 0 auto;
@@ -303,12 +303,12 @@ summary {
   border: 3px solid var(--accent);
   transition: transform 0.2s;
 }
-
+/*états et intéractions*/
 summary::-webkit-details-marker { display: none; }
 summary:hover { transform: scale(1.07); }
 details[open] summary { margin-bottom: 12px; }
 details { text-align: left; }
-
+/*sous titres de section*/
 h3 {
   font-family: var(--f-script);
   font-weight: 400;
@@ -317,7 +317,7 @@ h3 {
   margin-top: 12px;
   border-bottom: 2px dotted var(--accent);
 }
-
+/*listes et puces*/
 ul, ol {
   margin: 8px 0 0 22px;
   font-size: 0.95rem;
@@ -327,6 +327,7 @@ li { margin-bottom: 4px; }
 li::marker { color: var(--c); font-weight: bold; }
 
 /* ---------- Photos et stickers (optionnels) ---------- */
+/*photo recette*/
 .recette img.photo {
   display: block;
   width: 100%;
@@ -336,7 +337,8 @@ li::marker { color: var(--c); font-weight: bold; }
   border: 3px solid var(--accent);
   margin-bottom: 14px;
 }
-
+/*stickers*/
+/*style des stickers*/
 .recette img.sticker {
   position: absolute;
   top: -22px;
@@ -351,7 +353,7 @@ li::marker { color: var(--c); font-weight: bold; }
   z-index: 2;
   transition: transform 0.2s;
 }
-
+/*effet de survol du stickers*/
 .recette img.sticker:hover { transform: rotate(0deg) scale(1.6); }
 
 /* ---------- Pied de page ---------- */
@@ -369,7 +371,7 @@ footer {
 /* ============================================================
    3. DÉCOR PROPRE À CHAQUE SAISON
    ============================================================ */
-
+/*positionnement des badges selon la saison*/
 /* Badge numéro (printemps, automne, hiver) */
 body[data-saison="printemps"] .recette::before,
 body[data-saison="automne"] .recette::before,
@@ -389,6 +391,7 @@ body[data-saison="hiver"] .recette::before {
 }
 
 /* ----- 🌸 PRINTEMPS ----- */
+/*bordure décorative sous l'en tête*/
 body[data-saison="printemps"] header::after {
   content: "";
   height: 28px;
@@ -397,7 +400,7 @@ body[data-saison="printemps"] header::after {
     radial-gradient(circle at 20px 28px, var(--nav-bg) 0 21px, transparent 22px) 0 0 / 80px 28px repeat-x,
     radial-gradient(circle at 60px 28px, var(--nav-bg) 0 16px, transparent 17px) 0 0 / 80px 28px repeat-x;
 }
-
+/*forme et style des cartes de printemps*/
 body[data-saison="printemps"] .recette {
   padding: 44px 22px 30px;
   border: 3px solid var(--c);
@@ -406,9 +409,9 @@ body[data-saison="printemps"] .recette {
   background: linear-gradient(180deg, color-mix(in srgb, var(--c) 12%, #ffffff) 0, #ffffff 110px);
   box-shadow: 0 12px 26px rgba(120, 70, 100, 0.15);
 }
-
+/*numéro de la recette*/
 body[data-saison="printemps"] .recette::before { content: "n° " counter(recette); }
-
+/*icône décorative en bas */
 body[data-saison="printemps"] .recette::after {
   content: "🌼";
   position: absolute;
@@ -419,6 +422,7 @@ body[data-saison="printemps"] .recette::after {
 }
 
 /* ----- ☀️ ÉTÉ ----- */
+/*bordure décorative sous l'en tête*/
 body[data-saison="ete"] header::before {
   content: "";
   height: 44px;
@@ -428,14 +432,14 @@ body[data-saison="ete"] header::before {
     radial-gradient(circle at 20px 0, #e63946 0 20px, transparent 21px) 0 24px / 80px 20px repeat-x,
     radial-gradient(circle at 60px 0, #fff8e0 0 20px, transparent 21px) 0 24px / 80px 20px repeat-x;
 }
-
+/*forme et style des cartes de été*/
 body[data-saison="ete"] header::after {
   content: "";
   height: 20px;
   margin: 30px -20px -46px;
   background: radial-gradient(circle at 20px 20px, var(--nav-bg) 0 20px, transparent 21px) 0 0 / 40px 20px repeat-x;
 }
-
+/*forme et style des cartes été*/
 body[data-saison="ete"] .recette {
   padding: 62px 22px 28px;
   border: 4px solid var(--c);
@@ -443,7 +447,7 @@ body[data-saison="ete"] .recette {
   box-shadow: 6px 6px 0 var(--c);
   overflow: hidden;
 }
-
+/*positionnement de l'auvent*/
 /* Auvent rayé sur chaque carte */
 body[data-saison="ete"] .recette::before {
   content: "";
@@ -457,21 +461,22 @@ body[data-saison="ete"] .recette::before {
     radial-gradient(circle at 15px 0, var(--c) 0 15px, transparent 16px) 0 24px / 60px 15px repeat-x,
     radial-gradient(circle at 45px 0, #ffefb8 0 15px, transparent 16px) 0 24px / 60px 15px repeat-x;
 }
-
+/*inclinaisons et survol des cartes été*/
 body[data-saison="ete"] .recette:nth-child(odd)  { transform: rotate(-1deg); }
 body[data-saison="ete"] .recette:nth-child(even) { transform: rotate(1deg); }
 body[data-saison="ete"] .recette:hover { transform: rotate(0deg) translateY(-6px); }
-
+/*positionnement du sticker été*/
 body[data-saison="ete"] .recette img.sticker { top: 50px; right: 10px; width: 80px; height: 80px; }
 
 /* ----- 🍂 AUTOMNE ----- */
+/*bordure décorative sous l'en tête*/
 body[data-saison="automne"] header::after {
   content: "";
   height: 14px;
   margin: 38px -20px -46px;
   background: conic-gradient(from 135deg at 50% 0, var(--nav-bg) 0 90deg, transparent 90deg) 0 0 / 28px 14px repeat-x;
 }
-
+/*forme et style des cartes automne*/
 body[data-saison="automne"] .recette {
   padding: 38px 22px 26px;
   border: 2px solid #4a3123;
@@ -480,10 +485,11 @@ body[data-saison="automne"] .recette {
   outline: 2px dashed var(--accent);
   outline-offset: -10px;
 }
-
+/*numéro de la recette*/
 body[data-saison="automne"] .recette::before { content: "n° " counter(recette); }
-
+/*bandeau décoratif*/
 /* ----- ❄️ HIVER ----- */
+/*bordure décorative sous l'en tête*/
 body[data-saison="hiver"] header::before {
   content: "";
   height: 34px;
@@ -497,14 +503,14 @@ body[data-saison="hiver"] header::before {
   background-size: 120px 34px;
   background-repeat: repeat-x;
 }
-
+/*bordure après*/
 body[data-saison="hiver"] header::after {
   content: "";
   height: 20px;
   margin: 34px -20px -46px;
   background: repeating-linear-gradient(45deg, #fffdf6 0 14px, #0b6e4f 14px 28px);
 }
-
+/*forme et style des cartes hiver*/
 body[data-saison="hiver"] .recette {
   padding: 40px 22px 26px;
   border: 4px solid var(--c);
@@ -513,18 +519,19 @@ body[data-saison="hiver"] .recette {
   outline: 2px dashed var(--accent);
   outline-offset: -11px;
 }
-
+/*numéro de la recette*/
 body[data-saison="hiver"] .recette::before { content: "Recette n° " counter(recette); }
-
+/*effet de survol des cartes hiver*/
 body[data-saison="hiver"] .recette:hover { transform: translateY(-6px) rotate(-1deg); }
 
 /* ============================================================
    4. ANIMATIONS : apparition des cartes + particules de saison
    ============================================================ */
+   /*animation d'apparition des cartes*/
 @keyframes apparition {
   from { opacity: 0; transform: translateY(26px); }
 }
-
+/*conteneur des particules*/
 #particules {
   position: fixed;
   inset: 0;
@@ -532,7 +539,7 @@ body[data-saison="hiver"] .recette:hover { transform: translateY(-6px) rotate(-1
   pointer-events: none;
   z-index: 40;
 }
-
+/*style de chaque particule*/
 #particules span {
   position: absolute;
   top: 0;
@@ -544,19 +551,19 @@ body[data-saison="hiver"] .recette:hover { transform: translateY(-6px) rotate(-1
 
 #particules.tombe span { animation-name: tomber; }
 #particules.monte span { animation-name: monter; }
-
+/*trajectoire diagonale avec rotation*/
 @keyframes tomber {
   from { transform: translate(0, -8vh) rotate(0deg); }
   50%  { transform: translate(40px, 50vh) rotate(180deg); }
   to   { transform: translate(-30px, 108vh) rotate(360deg); }
 }
-
+/*mouvement monter des particules*/
 @keyframes monter {
   from { transform: translate(0, 108vh) scale(0.6); }
   50%  { transform: translate(30px, 50vh) scale(1); }
   to   { transform: translate(-20px, -8vh) scale(1.1); }
 }
-
+/*accessibilité réduction des mouvements*/
 @media (prefers-reduced-motion: reduce) {
   #particules { display: none; }
   .recette { animation: none; }
@@ -566,10 +573,11 @@ body[data-saison="hiver"] .recette:hover { transform: translateY(-6px) rotate(-1
 /* ============================================================
    5. ADAPTATION TABLETTE ET TÉLÉPHONE
    ============================================================ */
+   /*affichage tablette max 900px*/
 @media (max-width: 900px) {
   .recettes { grid-template-columns: repeat(2, 1fr); }
 }
-
+/*affichage téléphone jusqu'à 600px*/
 @media (max-width: 600px) {
   .recettes { grid-template-columns: 1fr; }
   .onglet { padding: 6px 14px; }
